@@ -1,0 +1,13 @@
+¿Que es el login en una aplicación?
+Es la puerta de entrada que permite a un usuario identificarse ante el sistema
+Consiste en un formulario donde la persona ingresa sus credenciales únicas como 
+el correo, nombre de usuario, contraseña, etc. Su función principal es la autenticación.
+¿Por qué algunas rutas deben estar protegidas?
+Porque cuando estan protegidas el servidor no dejará ver ni usar esa dirección a menos 
+que verifique primero que el usuario tiene la "llave digital" correcta. Además, protegerlas
+implica autorizaciónes, seguridad del sistema y privacidad.
+¿Qué tipo de información no debería exponerse públicamente?
+En una plataforma digital hay datos que deben permanecer estrictamente privados para 
+proteger a las personas y al propio sistema, como nombres completos, números de cédula o 
+documento de identidad, números de teléfono celular, correos electrónicos personales, la 
+dirección exacta de la vivienda de los usuarios, contraseñas, tokens de API, etc.

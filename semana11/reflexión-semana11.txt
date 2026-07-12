@@ -1,0 +1,8 @@
+Porque necesita un motor sólido y seguro que la impulse, una plataforma de participación
+ciudadana se basa en la información de los usuarios: reportes de daños, propuestas, 
+apoyos a causas, votos, entre otros. Un aspecto clave de este tipo de plataformas es la
+autenticación de los usuarios, gracias a ello se evita el fraude, la manipulación y la
+destrucción de la credibilidad del proceso. La base de datos resplada  al sistema para 
+almacenar la voz comunitaria; la autenticación le da legitimidad para que los procesos
+sean transparentes y justos; y la protección de información le otorga la seguridad 
+indispensable para que la comunidad participe sin miedo. 

@@ -1,0 +1,15 @@
+Estructura de la interfaz
+Panel Superior: Formulario para crear una Causa
+En la parte superior de la pantalla se encuentra una tarjeta fija titulada 
+(Iniciar una Nueva Causa Comunitaria), en donde se deben agregar el titulo, 
+descripción, fecha y un botón para (publicar la causa).
+Vista de Causas Disponibles
+Es una lista vertical donde cada causa se organiza dentro de una caja o 
+tarjeta independiente, las cuales muestran el titulo de la causa, descripción 
+y fecha.
+Zona de interacción
+Es un indicador visual con un icono (por ejemplo, una mano levantada o un corazón) que 
+muestra el número acumulado en tiempo real.
+Botón "Apoyar Causa": Un botón llamativo que, al ser presionado por un usuario, incrementa
+el contador instantáneamente de forma interactiva y cambia de color para confirmar que su
+apoyo fue registrado.

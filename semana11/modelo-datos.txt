@@ -1,0 +1,29 @@
+Ejemplo diseño de modelo de datos simple
+Entidad: Reporte
+
+Campos principales
+Id (Identificador único numérico o alfanumérico)
+Categoria (Infraestructura, Residuos, Seguridad,etc.)
+Descripción (Texto detallado del problema)
+Sector_zona (Nombre del barrio o vereda)
+Evidencia_URL (Enlace a la foto guardada en el servidor)
+Estado (endiente, En revisión, Resuelto)
+Fecha_creación (Día y hora del registro)
+
+Propósito
+Almacenar toda la información pública y operativa de las incidencias reportadas por la
+ciudadanía para que el equipo de veeduría pueda visualizarlas, filtrarlas y realizar el
+seguimiento en el panel de control.
+
+Entidad: Bitacora_Seguimiento
+
+Campos principales
+Id (Identificador único numérico o alfanumérico)
+reporte_id (Relación directa con el id del Reporte afectado)
+veedor_id (Identificador del miembro del equipo que realiza la acción)
+comentario_interno (Notas técnicas sobre las gestiones realizadas o respuestas de las entidades)
+fecha_actualización (Día y hora de la anotación)
+
+Propósito:
+Registrar el historial detallado de todas las acciones tomadas por el equipo sobre 
+un caso específico. 
